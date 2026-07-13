@@ -1,0 +1,409 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Candela Controls | We Light the World's Most Iconic Spaces</title>
+    <meta name="description"
+        content="From NASA's Space Shuttle to bridges that glow for miles — we are the specialty lighting systems integrators behind the world's most extraordinary spaces.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+    <!-- Navigation -->
+    <nav class="navbar" id="navbar">
+        <div class="container nav-content">
+            <a href="#" class="logo">
+                <span class="logo-text">CANDELA</span>
+                <span class="logo-subtext">CONTROLS</span>
+            </a>
+            <div class="nav-links">
+                <a href="#work" class="nav-link">Projects</a>
+                <a href="#services" class="nav-link">Services</a>
+                <a href="#about" class="nav-link">About</a>
+                <a href="#contact" class="btn btn-outline nav-cta">Start Your Project</a>
+            </div>
+            <button class="mobile-toggle" aria-label="Toggle Menu" id="mobileToggle">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </div>
+    </nav>
+
+    <!-- Mobile Menu -->
+    <div class="mobile-menu" id="mobileMenu">
+        <div class="mobile-nav-links">
+            <a href="#work" class="mobile-nav-link">Projects</a>
+            <a href="#services" class="mobile-nav-link">Services</a>
+            <a href="#about" class="mobile-nav-link">About</a>
+            <a href="#contact" class="btn btn-primary">Start Your Project</a>
+        </div>
+    </div>
+
+    <!-- Hero Section -->
+    <header class="hero">
+        <!-- Cinematic background using Unsplash placeholder for Sunshine Skyway Bridge at night -->
+        <div class="hero-bg"
+            style="background-image: url('https://images.unsplash.com/photo-1542360663-8f40838b8d7a?auto=format&fit=crop&w=1920&q=80');">
+        </div>
+        <div class="hero-overlay"></div>
+        <canvas id="heroParticles"></canvas>
+
+        <div class="container hero-content">
+            <h1 class="hero-title reveal-text">We Light the World's<br>Most Iconic Spaces</h1>
+            <p class="hero-subtitle fade-in-up">From NASA's Space Shuttle to bridges that glow for miles — we make
+                extraordinary lighting happen.</p>
+            <div class="hero-cta-wrapper fade-in-up delay-1">
+                <a href="#contact" class="btn btn-primary btn-large glow-effect">Start Your Project</a>
+            </div>
+        </div>
+
+        <div class="trust-bar fade-in-up delay-2">
+            <div class="container">
+                <p class="trust-label">TRUSTED BY THE WORLD'S BEST</p>
+                <div class="trust-logos">
+                    <h3 class="trust-logo">NASA</h3>
+                    <h3 class="trust-logo">WALT DISNEY WORLD</h3>
+                    <h3 class="trust-logo">NAT GEO</h3>
+                    <h3 class="trust-logo">SEAWORLD</h3>
+                    <h3 class="trust-logo">HARD ROCK</h3>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Project Showcase (Wall of Proof) -->
+    <section id="work" class="section projects-section">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">The Wall of Proof</h2>
+                <p class="section-desc">Our results speak for themselves. The venues millions visit, powered by Candela.
+                </p>
+            </div>
+
+            <!-- Asymmetric Grid for Editorial Feel -->
+            <div class="projects-grid">
+
+                <!-- Project 1 (Large Featured) — Sunshine Skyway Bridge -->
+                <article class="project-card large reveal-card">
+                    <div class="project-img-wrapper">
+                        <img src="images/sunshine-skyway-bridge.png"
+                            alt="Sunshine Skyway Bridge lit in blue and gold at night" class="project-img" loading="lazy">
+                        <div class="project-overlay"></div>
+                    </div>
+                    <div class="project-content">
+                        <span class="project-client">FDOT • TAMPA, FL</span>
+                        <h3 class="project-title">Sunshine Skyway Bridge</h3>
+                        <p class="project-result">1,824 high-efficiency LEDs spanning 2.5 miles of iconic
+                            infrastructure.</p>
+                    </div>
+                </article>
+
+                <!-- Project 2 — Shuttle Atlantis Exhibit -->
+                <article class="project-card reveal-card">
+                    <div class="project-img-wrapper">
+                        <img src="images/shuttle-atlantis.png"
+                            alt="Space Shuttle Atlantis on display at Kennedy Space Center" class="project-img" loading="lazy">
+                        <div class="project-overlay"></div>
+                    </div>
+                    <div class="project-content">
+                        <div class="award-badge">🏆 THEA AWARD</div>
+                        <span class="project-client">NASA KENNEDY SPACE CENTER</span>
+                        <h3 class="project-title">Shuttle Atlantis Exhibit</h3>
+                        <p class="project-result">After 33 missions, we lit the orbiter on her final one.</p>
+                    </div>
+                </article>
+
+                <!-- Project 3 — The Franklin Institute -->
+                <article class="project-card reveal-card">
+                    <div class="project-img-wrapper">
+                        <img src="images/franklin-institute.png"
+                            alt="The Franklin Institute immersive space gallery exhibit" class="project-img" loading="lazy">
+                        <div class="project-overlay"></div>
+                    </div>
+                    <div class="project-content">
+                        <span class="project-client">THE FRANKLIN INSTITUTE • PHILADELPHIA</span>
+                        <h3 class="project-title">The Franklin Institute</h3>
+                        <p class="project-result">Immersive illumination inspiring the next generation of explorers.</p>
+                    </div>
+                </article>
+
+                <!-- Project 4 — Steinmetz Hall -->
+                <article class="project-card reveal-card">
+                    <div class="project-img-wrapper">
+                        <img src="images/steinmetz-hall.png"
+                            alt="Steinmetz Hall interior at Dr. Phillips Center for the Performing Arts" class="project-img" loading="lazy">
+                        <div class="project-overlay"></div>
+                    </div>
+                    <div class="project-content">
+                        <span class="project-client">DR. PHILLIPS CENTER • ORLANDO</span>
+                        <h3 class="project-title">Steinmetz Hall</h3>
+                        <p class="project-result">Integrated architectural & theatrical lighting for a world-class
+                            acoustic marvel.</p>
+                    </div>
+                </article>
+
+                <!-- Project 5 — Harrah's Cherokee Casino -->
+                <article class="project-card reveal-card">
+                    <div class="project-img-wrapper">
+                        <img src="images/harrahs-cherokee.png"
+                            alt="Harrah's Cherokee Casino interior with dynamic blue lighting" class="project-img" loading="lazy">
+                        <div class="project-overlay"></div>
+                    </div>
+                    <div class="project-content">
+                        <span class="project-client">HARRAH'S CHEROKEE • NORTH CAROLINA</span>
+                        <h3 class="project-title">Harrah's Cherokee Casino</h3>
+                        <p class="project-result">Dynamic architectural lighting transforming one of the Southeast's premier entertainment destinations.</p>
+                    </div>
+                </article>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- By The Numbers -->
+    <section class="section stats-section" id="statsGrid">
+        <div class="container">
+            <div class="stats-grid">
+                <div class="stat-item">
+                    <span class="stat-number" data-target="25">0</span><span class="stat-suffix">+</span>
+                    <p class="stat-label">Years of Experience</p>
+                </div>
+                <div class="stat-item">
+                    <span class="stat-number" data-target="5">0</span>
+                    <p class="stat-label">THEA Awards Won</p>
+                </div>
+                <div class="stat-item">
+                    <span class="stat-number" data-target="7">0</span>
+                    <p class="stat-label">States Licensed In</p>
+                </div>
+                <div class="stat-item">
+                    <span class="stat-number" data-target="100">0</span><span class="stat-suffix">+</span>
+                    <p class="stat-label">Years Combined Team Expertise</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- What We Do (Services) -->
+    <section id="services" class="section services-section">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">How We Do It</h2>
+                <p class="section-desc">We don't manufacture the lights. We build the brains behind them.</p>
+            </div>
+
+            <div class="services-grid">
+                <div class="service-card reveal-up">
+                    <div class="service-icon">🎨</div>
+                    <h3 class="service-title">Design It</h3>
+                    <p class="service-desc">We plan your complete lighting control ecosystem from scratch.</p>
+                </div>
+                <div class="service-card reveal-up" style="transition-delay: 0.1s;">
+                    <div class="service-icon">🔧</div>
+                    <h3 class="service-title">Build It</h3>
+                    <p class="service-desc">We fabricate custom control panels in our UL 508A certified shop.</p>
+                </div>
+                <div class="service-card reveal-up" style="transition-delay: 0.2s;">
+                    <div class="service-icon">🔌</div>
+                    <h3 class="service-title">Integrate It</h3>
+                    <p class="service-desc">We combine the best brands into one seamless, unified system.</p>
+                </div>
+                <div class="service-card reveal-up" style="transition-delay: 0.3s;">
+                    <div class="service-icon">💻</div>
+                    <h3 class="service-title">Program It</h3>
+                    <p class="service-desc">We create simple, user-friendly interfaces for complex lighting.</p>
+                </div>
+                <div class="service-card reveal-up" style="transition-delay: 0.4s;">
+                    <div class="service-icon">🏗️</div>
+                    <h3 class="service-title">Install It</h3>
+                    <p class="service-desc">We handle everything on-site, alongside your general contractors.</p>
+                </div>
+                <div class="service-card reveal-up" style="transition-delay: 0.5s;">
+                    <div class="service-icon">🎓</div>
+                    <h3 class="service-title">Teach It</h3>
+                    <p class="service-desc">We train your facility staff so they completely own the system.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Awards Section -->
+    <section class="section awards-section">
+        <div class="container">
+            <div class="awards-wrapper">
+                <div class="awards-content">
+                    <h2 class="awards-title">The "Oscars" of Our Industry</h2>
+                    <p class="awards-desc">Candela Controls has been honored with 5 prestigious THEA Awards by the
+                        Themed Entertainment Association, plus the ARCHI-TECH AV Award.</p>
+
+                    <ul class="awards-list">
+                        <li class="award-item reveal-left">
+                            <span class="award-year">2007</span>
+                            <div class="award-details">
+                                <strong>THEA Award</strong>
+                                <span>Shuttle Launch Experience • Kennedy Space Center</span>
+                            </div>
+                        </li>
+                        <li class="award-item reveal-left" style="transition-delay: 0.1s;">
+                            <span class="award-year">2005</span>
+                            <div class="award-details">
+                                <strong>THEA Award</strong>
+                                <span>Abraham Lincoln Presidential Museum</span>
+                            </div>
+                        </li>
+                        <li class="award-item reveal-left" style="transition-delay: 0.2s;">
+                            <span class="award-year">2003</span>
+                            <div class="award-details">
+                                <strong>THEA Award</strong>
+                                <span>Tomb Raider: The Ride • Paramount's Kings Island</span>
+                            </div>
+                        </li>
+                        <li class="award-item reveal-left" style="transition-delay: 0.3s;">
+                            <span class="award-year">2002</span>
+                            <div class="award-details">
+                                <strong>THEA Award</strong>
+                                <span>Ireland (Castle O'Sullivan) • Busch Gardens</span>
+                            </div>
+                        </li>
+                        <li class="award-item reveal-left" style="transition-delay: 0.4s;">
+                            <span class="award-year">2001</span>
+                            <div class="award-details">
+                                <strong>THEA Award</strong>
+                                <span>Exploration in the New Millennium • Kennedy Space Center</span>
+                            </div>
+                        </li>
+                    </ul>
+                </div>
+                <div class="awards-visual reveal-right">
+                    <!-- Stylized trophy graphic or abstract gold award imagery -->
+                    <div class="trophy-glow"></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Industries Grid -->
+    <section class="section industries-section">
+        <div class="container">
+            <h2 class="section-title text-center">Industries We Transform</h2>
+            <div class="industries-grid">
+                <div class="industry-item">Theme Parks</div>
+                <div class="industry-item">Museums & Exhibits</div>
+                <div class="industry-item">Performing Arts</div>
+                <div class="industry-item">Gaming & Casinos</div>
+                <div class="industry-item">Infrastructure</div>
+                <div class="industry-item">Hospitality & Retail</div>
+                <div class="industry-item">Healthcare</div>
+                <div class="industry-item">Education</div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About / Origin Story -->
+    <section id="about" class="section about-section">
+        <div class="container">
+            <div class="about-grid">
+                <div class="about-image reveal-card">
+                    <!-- Photo of founders or high-end architectural shot -->
+                    <img src="https://images.unsplash.com/photo-1600607688969-a5bfcd646154?auto=format&fit=crop&w=800&q=80"
+                        alt="Candela Controls Team Environment" loading="lazy">
+                </div>
+                <div class="about-content">
+                    <h2 class="section-title">Doing it our way since 1999.</h2>
+                    <p class="about-text">Founded by lighting veterans Bill Ellis and Steven Helliker, Candela Controls
+                        was built on a simple premise: complex lighting doesn't have to mean being locked into a single
+                        manufacturer's ecosystem.</p>
+                    <p class="about-text">As an independent, multi-state licensed integrator and UL 508A panel shop, we
+                        handpick the best technology from across the industry to build a nervous system for your venue's
+                        lighting.</p>
+                    <p class="about-text highlight">27 years and 5 THEA Awards later, we're still at it.</p>
+
+                    <div class="partners-strip">
+                        <span>INTEGRATING THE BEST:</span>
+                        <div class="partner-names">
+                            ETC • CRESTRON • PHILIPS • WATTSTOPPER • LUMENPULSE
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact CTA -->
+    <section id="contact" class="section contact-section">
+        <div class="contact-glow"></div>
+        <div class="container">
+            <div class="contact-wrapper">
+                <div class="contact-info">
+                    <h2 class="contact-title">Ready to Light Something Extraordinary?</h2>
+                    <p class="contact-desc">Let's talk about the backbone of your next iconic project.</p>
+
+                    <a href="tel:4076542420" class="contact-phone">(407) 654-2420</a>
+                    <p class="contact-address">822 Mary's Park Pl<br>Winter Garden, FL 34787</p>
+                </div>
+
+                <div class="contact-form-wrapper reveal-up">
+                    <form class="contact-form"
+                        onsubmit="event.preventDefault(); alert('Form submitted successfully!');">
+                        <div class="form-group">
+                            <label for="name">Name</label>
+                            <input type="text" id="name" placeholder="John Doe" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="email">Email</label>
+                            <input type="email" id="email" placeholder="john@company.com" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="project">Project Type</label>
+                            <select id="project" required>
+                                <option value="" disabled selected>Select an industry...</option>
+                                <option value="theme-park">Theme Park / Entertainment</option>
+                                <option value="museum">Museum / Exhibit</option>
+                                <option value="theatre">Theatre / Performing Arts</option>
+                                <option value="infrastructure">Bridge / Infrastructure</option>
+                                <option value="other">Other Commercial</option>
+                            </select>
+                        </div>
+                        <div class="form-group">
+                            <label for="message">Message</label>
+                            <textarea id="message" rows="4" placeholder="Tell us about your project..."
+                                required></textarea>
+                        </div>
+                        <button type="submit" class="btn btn-primary btn-block glow-effect">Send Message</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-bottom">
+                <div class="copyright">
+                    &copy; 2026 Candela Controls Inc. All Rights Reserved.
+                </div>
+                <div class="licenses">
+                    <small>FL: ES0000320 | GA: LVG105206 | MS: 21589-SC | TN: 00067946 | LA: 62615 | AL: S-52769 | NJ:
+                        1358</small>
+                </div>
+                <div class="social-links">
+                    <a href="#" aria-label="LinkedIn">IN</a>
+                    <a href="#" aria-label="Twitter">X</a>
+                    <a href="#" aria-label="Facebook">FB</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
